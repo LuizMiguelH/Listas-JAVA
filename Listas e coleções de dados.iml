@@ -6,7 +6,7 @@
       <sourceFolder url="file://$MODULE_DIR$/2914-java-screenmatch-listas-colecoes-main/src" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
-    <orderEntry type="module-library">
+    <orderEntry type="module-library" exported="">
       <library>
         <CLASSES>
           <root url="jar://$USER_HOME$/Downloads/gson-2.15.0.jar!/" />
